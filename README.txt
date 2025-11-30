@@ -20,7 +20,8 @@ HOW TO RUN USING DOCKER:
    docker run -it todo-app
 
 GITHUB REPOSITORY URL:
-(Your GitHub repository link goes here)
+https://github.com/Ghan0101/todo-app
 
 DOCKER HUB IMAGE URL:
+
 https://hub.docker.com/r/karim006/todo-app
